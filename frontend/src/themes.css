@@ -1,0 +1,157 @@
+.role-student aside {
+  background: linear-gradient(155deg, #0d57bf, #082750);
+}
+.role-student nav .active,
+.role-student nav button:hover {
+  background: #176ee3;
+}
+.role-parent aside {
+  background: linear-gradient(155deg, #09613b, #04351f);
+}
+.role-parent nav .active,
+.role-parent nav button:hover {
+  background: #13934e;
+}
+.role-teacher aside {
+  background: linear-gradient(155deg, #50318d, #1f1549);
+}
+.role-teacher nav .active,
+.role-teacher nav button:hover {
+  background: #7546bb;
+}
+.role-admin aside {
+  background: linear-gradient(155deg, #2f333b, #13161b);
+}
+.role-admin nav .active,
+.role-admin nav button:hover {
+  background: #ef6a21;
+}
+.profile-edit {
+  grid-template-columns: 1fr 1fr auto;
+  align-items: end;
+  background: #fff;
+  border: 1px solid #e6ebf3;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 0;
+}
+.profile-edit .form-message {
+  grid-column: 1/-1;
+}
+.people {
+  max-width: 760px;
+  background: #fff;
+  border: 1px solid #e6ebf3;
+  border-radius: 14px;
+  padding: 24px;
+}
+.people h2 {
+  margin: 0;
+}
+.people > div > p {
+  color: #6c7891;
+}
+.people form {
+  grid-template-columns: 1fr 1fr;
+}
+.people form label:last-of-type {
+  grid-column: 1/-1;
+}
+.people .form-message {
+  grid-column: 1/-1;
+}
+@media (max-width: 680px) {
+  .profile-edit,
+  .people form {
+    grid-template-columns: 1fr;
+  }
+  .profile-edit .primary {
+    width: 100%;
+  }
+}
+.profile-avatar {
+  overflow: hidden;
+}
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.people-list {
+  margin-top: 28px;
+  border-top: 1px solid #e8edf5;
+}
+.people-list h3 {
+  font: 600 16px Outfit;
+}
+.people-list article {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+.people-list article > div {
+  flex: 1;
+}
+.people-list b,
+.people-list span,
+.people-list small {
+  display: block;
+}
+.people-list span,
+.people-list small {
+  font-size: 12px;
+  color: #71809a;
+}
+.danger-button {
+  border: 1px solid #ffd0cf;
+  border-radius: 6px;
+  background: #fff5f5;
+  color: #c33b32;
+  padding: 8px 10px;
+  font: 600 12px "DM Sans";
+  cursor: pointer;
+}
+.edit-sheet {
+  position: fixed;
+  inset: 0;
+  background: #13213c66;
+  display: grid;
+  place-items: center;
+  z-index: 10;
+}
+.edit-sheet form {
+  width: min(440px, calc(100vw - 32px));
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px;
+}
+.edit-sheet h3 {
+  margin: 0;
+}
+
+.brand .mark,
+.user > span {
+  display: grid;
+  overflow: hidden;
+  place-items: center;
+}
+
+.brand .mark img,
+.user > span img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.school-logo-preview {
+  display: block;
+  width: 76px;
+  height: 76px;
+  object-fit: cover;
+  border: 1px solid #cbd7eb;
+  border-radius: 12px;
+}
+
+.directory-toolbar{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-top:22px}.directory-toolbar label{display:grid;gap:6px;flex:1;font:600 13px Outfit;color:#314567}.directory-toolbar input{padding:10px 11px;border:1px solid #cbd7eb;border-radius:8px;font:14px 'DM Sans'}.directory-toolbar>b{font:600 13px Outfit;color:#667b9f}.people-groups{display:grid;gap:18px}.people-list h3 span{color:#71809a;font-weight:500}.people-list article{gap:10px}.person-summary{appearance:none;border:0;background:transparent;display:flex;align-items:center;gap:11px;flex:1;min-width:0;text-align:left;cursor:pointer;padding:0}.person-summary>span:last-child{display:grid;gap:2px;min-width:0}.person-summary b,.person-summary small,.person-summary em{display:block}.person-summary small,.person-summary em{font-size:12px;color:#71809a;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.person-summary em{font-style:normal}.directory-avatar,.detail-avatar{display:grid;place-items:center;flex:0 0 auto;overflow:hidden;border-radius:50%;background:#e6efff;color:#1e5ab8;font:700 14px Outfit}.directory-avatar{width:42px;height:42px}.directory-avatar img,.detail-avatar img{width:100%;height:100%;object-fit:cover}.person-detail{width:min(820px,calc(100vw - 32px));background:#fff;border-radius:16px;padding:25px;position:relative}.detail-close{position:absolute;right:14px;top:11px;border:0;background:transparent;color:#536682;font-size:26px;cursor:pointer}.detail-hero{display:flex;align-items:center;gap:14px;border-bottom:1px solid #e7edf6;padding-bottom:17px}.detail-avatar{width:78px;height:78px;font-size:24px}.detail-hero h2{margin:0;color:#172c55}.detail-hero p{margin:4px 0;color:#536682;text-transform:capitalize}.detail-hero small{color:#71809a}.detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}@media(max-width:680px){.directory-toolbar{display:grid;align-items:stretch}.people-list article{align-items:flex-start;flex-wrap:wrap}.person-summary{min-width:100%}.detail-grid{grid-template-columns:1fr}.person-detail{padding:18px}.detail-hero{align-items:flex-start;flex-wrap:wrap}}

@@ -1,0 +1,11 @@
+{
+  "name": "greenfield-school-erp",
+  "private": true,
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "dev": "concurrently \"npm --workspace frontend run dev\" \"npm --workspace backend run dev\"",
+    "build": "npm --workspace frontend run build",
+    "test": "npm --workspace backend test"
+  },
+  "devDependencies": { "concurrently": "^9.1.0" }
+}

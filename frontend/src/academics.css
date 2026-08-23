@@ -1,0 +1,66 @@
+.academics {
+  display: grid;
+  gap: 16px;
+}
+.academics > div > p:not(.eyebrow) {
+  color: #6d7890;
+}
+.academic-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.academic-grid > article,
+.assignment-card {
+  background: #fff;
+  border: 1px solid #e6ebf3;
+  border-radius: 13px;
+  padding: 18px;
+}
+.academic-grid h3,
+.assignment-card h3 {
+  margin: 0;
+  font: 600 16px Outfit;
+}
+.academic-grid form,
+.assignment-card form {
+  margin-top: 13px;
+}
+.academic-grid form {
+  grid-template-columns: 1fr;
+}
+.assignment-card form {
+  grid-template-columns: repeat(3, 1fr);
+}
+.records {
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #edf0f5;
+}
+.records li {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:9px;
+  font-size: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+.records .danger-button{padding:5px 8px;font-size:11px}
+.records .muted {
+  color: #8590a3;
+}
+@media (max-width: 900px) {
+  .academic-grid {
+    grid-template-columns: 1fr;
+  }
+  .assignment-card form {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .assignment-card form {
+    grid-template-columns: 1fr;
+  }
+}

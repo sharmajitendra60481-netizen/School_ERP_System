@@ -1,0 +1,73 @@
+.notices {
+  display: grid;
+  gap: 18px;
+  max-width: 900px;
+}
+.notice-compose,
+.notice-list article {
+  background: #fff;
+  border: 1px solid #e5ebf6;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 7px 20px rgba(28, 53, 99, 0.05);
+}
+.notice-compose {
+  display: grid;
+  gap: 10px;
+}
+.notice-compose input[type="text"],
+.notice-compose textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 11px;
+  border: 1px solid #cbd7eb;
+  border-radius: 8px;
+  font: inherit;
+}
+.notice-compose label {
+  color: #475a7e;
+  font-size: 0.88rem;
+}
+.notice-compose label input {
+  width: auto;
+  margin-right: 7px;
+}
+.notice-list {
+  display: grid;
+  gap: 12px;
+}
+.notice-list article {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+.notice-list small {
+  color: #6a7c9d;
+}
+.notice-list h3 {
+  margin: 6px 0;
+  color: #172c55;
+}
+.notice-list p {
+  margin: 0;
+  color: #495d82;
+  white-space: pre-wrap;
+}
+.notice-list article > span {
+  height: max-content;
+  border-radius: 999px;
+  background: #edf5ff;
+  color: #2456a7;
+  padding: 5px 8px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+@media (max-width: 580px) {
+  .notice-list article {
+    display: grid;
+  }
+  .notice-list article > span {
+    width: max-content;
+  }
+}

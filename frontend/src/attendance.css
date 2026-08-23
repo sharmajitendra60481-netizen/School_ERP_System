@@ -1,0 +1,83 @@
+.attendance {
+  display: grid;
+  gap: 18px;
+}
+.attendance-controls,
+.attendance-history,
+.attendance-summary article {
+  background: #fff;
+  border: 1px solid #e5ebf6;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 7px 20px rgba(28, 53, 99, 0.05);
+}
+.attendance-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.attendance-controls > select,
+.attendance-controls > input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 11px;
+  border: 1px solid #cbd7eb;
+  border-radius: 8px;
+  background: #fff;
+  color: #172c55;
+}
+.attendance-controls > .primary {
+  grid-column: 1/-1;
+}
+.attendance-students {
+  grid-column: 1/-1;
+  display: grid;
+  gap: 7px;
+  max-height: 300px;
+  overflow: auto;
+  border-top: 1px solid #edf1f8;
+  padding-top: 10px;
+}
+.attendance-students label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border: 1px solid #edf1f8;
+  border-radius: 8px;
+}
+.attendance-students select {
+  min-width: 120px;
+  padding: 7px;
+  border: 1px solid #cbd7eb;
+  border-radius: 7px;
+}
+.attendance-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+.attendance-summary article {
+  display: grid;
+  gap: 5px;
+}
+.attendance-summary small {
+  color: #607094;
+}
+.attendance-summary b {
+  font: 700 28px Outfit;
+  color: #174ea6;
+}
+.attendance-history h3 {
+  margin: 0 0 12px;
+  color: #172c55;
+}
+@media (max-width: 720px) {
+  .attendance-controls {
+    grid-template-columns: 1fr;
+  }
+  .attendance-summary {
+    grid-template-columns: 1fr;
+  }
+}

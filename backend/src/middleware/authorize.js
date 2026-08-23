@@ -1,0 +1,1 @@
+export function authorize(permission) { return (req,res,next) => req.user.permissions.includes('*') || req.user.permissions.includes(permission) ? next() : res.status(403).json({ error:'Permission denied' }); }
