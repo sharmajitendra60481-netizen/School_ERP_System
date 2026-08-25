@@ -1,3 +1,12 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-export default defineConfig({ envDir: '..', plugins: [react()], server: { port: 5173 } });
+
+const repositoryName = process.env.GITHUB_REPOSITORY?.split('/')[1];
+const base = process.env.GITHUB_ACTIONS === 'true' && repositoryName ? `/${repositoryName}/` : '/';
+
+export default defineConfig({
+  base,
+  envDir: '..',
+  plugins: [react()],
+  server: { port: 5173 }
+});
